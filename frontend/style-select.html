@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Style — GlowUp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <a href="/" class="back-link">← Back</a>
+        <h1>What style are you thinking of?</h1>
+        <p class="subtitle">What kind of makeup are you thinking of?</p>
+    </header>
+
+
+
+
+    <main>
+        <div class="photo-preview-small">
+            <img id="captured-photo" alt="Your captured photo">
+        </div>
+
+
+
+
+        <div class="style-cards">
+            <div class="style-card" data-style="Natural">
+                <h2>🌿 Natural</h2>
+                <p class="style-description">Thinking of light, fresh, and effortless? Enhance your features with minimal makeup!</p>
+                <ul class="style-features">
+                    <li>Tinted moisturizer</li>
+                    <li>Subtle eye definition</li>
+                    <li>Your lips but better</li>
+                    <li>Natural cheek blush</li>
+                </ul>
+                <button class="btn btn-primary btn-select">I'm going Natural!</button>
+            </div>
+
+
+
+
+            <div class="style-card" data-style="Full Face">
+                <h2>💄 Full Face</h2>
+                <p class="style-description">Thinking of looking polished and complete? A full face of makeup that defines your features!</p>
+                <ul class="style-features">
+                    <li>Full coverage foundation</li>
+                    <li>Defined eye makeup</li>
+                    <li>Bold lipstick</li>
+                    <li>Contour and highlight</li>
+                </ul>
+                <button class="btn btn-primary btn-select">I'm going Full Face!</button>
+            </div>
+
+
+
+
+            <div class="style-card" data-style="Glam">
+                <h2>✨ Glam</h2>
+                <p class="style-description">Thinking of looking Dramatic and show-stopping. Try red carpet-ready makeup for your special occasions.</p>
+                <ul class="style-features">
+                    <li>Flawless full coverage</li>
+                    <li>Smokey eyes or glitter</li>
+                    <li>Dramatic lip color</li>
+                    <li>Bold contour</li>
+                </ul>
+                <button class="btn btn-primary btn-select">I'm going Glam!</button>
+            </div>
+        </div>
+
+
+
+
+        <div id="loading" class="loading" style="display:none;">
+            <div class="spinner"></div>
+            <p>Analyzing your photo...</p>
+        </div>
+
+
+
+
+        <div id="error-message" class="error-message" style="display:none;">
+            <span id="error-text"></span>
+            <button id="close-error" class="btn-close">×</button>
+        </div>
+    </main>
+
+
+
+
+</div>
+
+
+
+
+<script src="js/api.js"></script>
+</body>
+</html>
+
+
+
+
+

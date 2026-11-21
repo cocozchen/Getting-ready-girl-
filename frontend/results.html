@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Recommendations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <a href="/" class="back-link">← Start Over</a>
+        <h1>Your Makeup Recommendations are Ready!!</h1>
+    </header>
+
+
+
+
+    <main>
+        <div class="results-header">
+            <div class="results-photo">
+                <img id="results-photo-img" alt="Your photo">
+            </div>
+            <div class="face-attributes-summary">
+                <h3>Detected Features</h3>
+                <div id="face-attributes-list" class="attributes-list"></div>
+            </div>
+        </div>
+
+
+
+
+        <div class="recommendations-grid">
+            <div class="recommendation-card">
+                <div class="card-icon"></div>
+                <h3>🧴 Base</h3>
+                <ul id="foundation-list" class="recommendation-list"></ul>
+            </div>
+
+            <div class="recommendation-card">
+                <div class="card-icon"></div>
+                <h3>👁️ Eyes</h3>
+                <ul id="eyes-list" class="recommendation-list"></ul>
+            </div>
+
+            <div class="recommendation-card">
+                <div class="card-icon"></div>
+                <h3>💋 Lip</h3>
+                <ul id="lips-list" class="recommendation-list"></ul>
+            </div>
+
+            <div class="recommendation-card">
+                <div class="card-icon"></div>
+                <h3>🍑 Cheeks & Blush</h3>
+                <ul id="cheeks-list" class="recommendation-list"></ul>
+            </div>
+
+            <div class="recommendation-card">
+                <div class="card-icon"></div>
+                <h3>🖊️ Eyebrows</h3>
+                <ul id="eyebrows-list" class="recommendation-list"></ul>
+            </div>
+
+            <div class="recommendation-card">
+                <div class="card-icon"></div>
+                <h3>💡 Feature Tips</h3>
+                <ul id="feature-tips-list" class="recommendation-list"></ul>
+            </div>
+
+            <div class="recommendation-card full-width">
+                <div class="card-icon"></div>
+                <h3>🎨 Technique Tips</h3>
+                <ul id="techniques-list" class="recommendation-list"></ul>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="actions">
+            <a href="/style-select.html" class="btn btn-secondary">Try Different Style</a>
+            <a href="/" class="btn btn-primary">Take New Photo</a>
+        </div>
+
+
+
+
+        <div id="error-message" class="error-message" style="display:none;">
+            <span id="error-text"></span>
+            <button id="close-error" class="btn-close">×</button>
+        </div>
+    </main>
+
+
+
+
+    <footer>
+        <p>Built with AI • Powered by Amazon Rekognition</p>
+    </footer>
+</div>
+
+
+
+
+<script src="js/api.js"></script>
+</body>
+</html>
+
+
+
+
+

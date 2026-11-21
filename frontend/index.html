@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup app</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Getting ready girl?</h1>
+        <p class="subtitle">We'll give you the makeup recommendations for your perfect glow up!</p>
+    </header>
+
+
+
+
+    <main>
+        <div class="camera-section">
+            <div id="camera-container" class="camera-container">
+                <video id="webcam" autoplay playsinline></video>
+                <canvas id="canvas" style="display:none;"></canvas>
+                <div id="camera-placeholder" class="camera-placeholder">
+                    <div class="camera-icon">📸</div>
+                    <p>Are you ready?</p>
+                    <p>Click the "start camera" button to begin</p>
+                    <button id="start-camera-btn" class="btn btn-primary">Start Camera</button>
+                </div>
+            </div>
+
+
+
+
+            <div class="camera-controls">
+                <button id="capture-btn" class="btn btn-capture" disabled>
+                    <span class="capture-icon">⭕</span> Capture Photo
+                </button>
+                <button id="retake-btn" class="btn btn-secondary" style="display:none;">
+                    🔄 Retake
+                </button>
+            </div>
+
+
+
+
+            <div id="preview-section" class="preview-section" style="display:none;">
+                <h3>Your Photo</h3>
+                <img id="preview" alt="Captured photo">
+                <button id="continue-btn" class="btn btn-primary">Continue to Style Selection →</button>
+            </div>
+        </div>
+
+
+
+
+        <div id="error-message" class="error-message" style="display:none;">
+            <span id="error-text"></span>
+            <button id="close-error" class="btn-close">×</button>
+        </div>
+
+
+
+
+        <div class="info-section">
+            <h3>How will this work?</h3>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-title">Take a Photo</div>
+                    <div class="step-description">Snap a picture of yourself with the capture button</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-title">Choose Your Style Preference</div>
+                    <div class="step-description">Thinking of Natural, a Full Face or a Complete Glam?</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-title">Get Your Recommendations</div>
+                    <div class="step-description">You'll receive your personalized makeup recommendations! </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+
+</div>
+
+
+
+
+<script src="js/camera.js"></script>
+</body>
+</html>
+
+
+
+
+
