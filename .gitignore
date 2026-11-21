@@ -35,3 +35,15 @@ bin/
 backend/data/training_data.jsonl
 backend/data/feedback_data.jsonl
 backend/__pycache__/
+
+### IDE files ###
+.idea/
+*.iml
+
+### Test files ###
+backend/test_*.py
+
+### Kotlin starter files (not used) ###
+src/
+out/
+.kotlin
