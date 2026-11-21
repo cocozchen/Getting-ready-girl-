@@ -30,3 +30,8 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Large data files ###
+backend/data/training_data.jsonl
+backend/data/feedback_data.jsonl
+backend/__pycache__/
