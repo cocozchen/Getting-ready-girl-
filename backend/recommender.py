@@ -637,27 +637,30 @@ def _get_technique_tips(style: str) -> list:
 def _get_feature_tips(eye_shape: str, lip_type: str, skin_tone: str, skin_undertone: str, eyebrow_shape: str, face_shape: str) -> list:
     """Generate a summary of feature-specific makeup tips."""
     tips = []
-    
-    tips.append(f"Your {eye_shape.lower()} eyes look best with eyeliner that {
+
+    eye_advice = (
         'elongates the shape outward' if eye_shape in ['Round', 'Downturned'] else
         'follows the natural upward angle' if eye_shape == 'Upturned' else
         'accentuates your natural shape'
-    }")
-    
-    tips.append(f"With {lip_type.lower()} lips, {
+    )
+    tips.append(f"Your {eye_shape.lower()} eyes look best with eyeliner that {eye_advice}")
+
+    lip_advice = (
         'embrace bold colors that make a statement' if lip_type == 'Full' else
         'use lip liner to create the illusion of fullness' if lip_type == 'Thin' else
         'highlight your defined cupid\'s bow' if lip_type == 'Cupid-bow' else
         'balance the proportions with strategic liner' if lip_type == 'Thick-bottom' else
         'your lips are versatile — experiment with different styles'
-    }")
-    
-    tips.append(f"For your {skin_tone.lower()} skin with {skin_undertone.lower()} undertones, {
+    )
+    tips.append(f"With {lip_type.lower()} lips, {lip_advice}")
+
+    undertone_advice = (
         'stick to cool-toned products: berry blushes, rose lipsticks, and silver/pearl highlighters' if skin_undertone == 'Cool' else
         'warm-toned products shine: peach/coral blush, golden highlighters, and warm lip shades' if skin_undertone == 'Warm' else
         'you have flexibility — both warm and cool tones work, but balanced shades look most natural' if skin_undertone == 'Neutral' else
         'earth tones, terracotta, and muted berry shades complement your olive undertone beautifully' if skin_undertone == 'Olive' else
         'match your product undertones carefully for the best results'
-    }")
-    
+    )
+    tips.append(f"For your {skin_tone.lower()} skin with {skin_undertone.lower()} undertones, {undertone_advice}")
+
     return tips
