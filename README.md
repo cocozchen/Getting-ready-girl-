@@ -74,6 +74,17 @@ python app.py
 
 The app will start at **http://localhost:5000**
 
+## Deploy a Live Website
+
+The GitHub repository link shows the source code; it is not the live app. GitHub Pages cannot run this project's Flask and MediaPipe backend. To publish the complete app, deploy it as a Render web service:
+
+1. Push this repository to GitHub.
+2. Sign in to [Render](https://render.com), choose **New → Blueprint**, and connect this repository.
+3. Render will read `render.yaml` and deploy the Flask app. Wait for the deployment to finish, then open the `onrender.com` URL shown in the Render dashboard.
+4. To enable OpenAI-generated recommendations, add `OPENAI_API_KEY` under the service's **Environment** settings and redeploy. Without it, the app uses its rule-based recommendations.
+
+The deployed Render URL is the website link to share; it will only exist after the Blueprint has been deployed. The included configuration uses a free Render web service, which may take a little time to wake up after inactivity.
+
 ## How to Use
 
 1. **Open** http://localhost:5000 in your browser
