@@ -119,3 +119,6 @@ Fix the face detection so it returns accurate, person-specific features instead 
 - Fixed `_round_metrics` to skip non-numeric values (undertone string).
 - Re-downloaded the MediaPipe model to ensure it's not corrupted.
 - Verified detection returns real features from all 478 landmarks.
+
+### ✓ Step 12: Fix Render missing `libGLESv2.so.2` runtime dependency
+Resolve the Linux shared-library error preventing the deployed website from starting, and verify the backend's dependency setup for Render.

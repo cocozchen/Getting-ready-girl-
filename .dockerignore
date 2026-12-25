@@ -1,0 +1,11 @@
+.git
+.junie
+.idea
+**/__pycache__
+*.py[cod]
+.venv
+venv
+backend/data/*.jsonl
+out
+src
+*.iml
