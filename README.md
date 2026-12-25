@@ -72,7 +72,7 @@ cd backend
 python app.py
 ```
 
-The app will start at **http://localhost:5000**
+The app will start at **https://glowup-makeup-recommendations.onrender.com**
 
 ## Deploy a Live Website
 
@@ -87,7 +87,7 @@ The deployed Render URL is the website link to share; it will only exist after t
 
 ## How to Use
 
-1. **Open** http://localhost:5000 in your browser
+1. **Open** https://glowup-makeup-recommendations.onrender.com in your browser
 2. **Click** "Start Camera" and allow camera permissions
 3. **Capture** a clear photo of your face
 4. **Choose** your preferred makeup style (Natural, Full Face, or Glam)
